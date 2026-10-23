@@ -539,10 +539,9 @@ jobs:
           draft: false
           prerelease: false
           generate_release_notes: true
+          # Standalone archives bundle the whole FLAC library (~2.5 GiB) and go over GitHub's
+          # 2 GiB release-asset limit, which failed this step; they stay downloadable as run artifacts.
           files: |
-            artifacts/sby-ost-tool-windows-standalone/*
             artifacts/sby-ost-tool-windows-streaming/*
-            artifacts/sby-ost-tool-linux-standalone/*
             artifacts/sby-ost-tool-linux-streaming/*
-            artifacts/sby-ost-tool-macos-standalone/*
             artifacts/sby-ost-tool-macos-streaming/*
