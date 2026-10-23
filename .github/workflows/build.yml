@@ -497,17 +497,18 @@ jobs:
           tar -czf "../${{ matrix.archive-name }}" "$APP_NAME"
           cd ..
 
-      - name: Upload artifact (Windows)
+      # Zip the whole dist folder: the release step attaches top-level files only, so
+      # uploading the bare folder shipped the .exe without its _internal/ directory.
+      - name: Create archive (Windows)
         if: startsWith(matrix.os, 'windows')
-        uses: actions/upload-artifact@v4
-        with:
-          name: ${{ matrix.artifact-name }}
-          path: ${{ matrix.dist-path }}
-          if-no-files-found: error
-          overwrite: true
+        shell: bash
+        run: |
+          cd dist
+          APP_NAME=$(basename "${{ matrix.dist-path }}")
+          7z a -tzip "../${{ matrix.archive-name }}" "$APP_NAME"
+          cd ..
 
-      - name: Upload artifact (Linux/macOS)
-        if: matrix.os != 'windows-latest'
+      - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.artifact-name }}

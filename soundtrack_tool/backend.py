@@ -178,9 +178,13 @@ class RenamerBackend(QObject):
         return self._filesystem.join(path1, path2)
 
     def check_and_create_soundtracks(self, emit_signal: bool = True) -> None:
-        if not self._output_folder:
+        if not self._output_folder or not Path(self._output_folder).is_dir():
             return
-        states = self._extractor.album_states(Path(self._output_folder))
+        try:
+            states = self._extractor.album_states(Path(self._output_folder))
+        except OSError as exc:
+            logger.warning(f"Could not scan output folder {self._output_folder}: {exc}")
+            return
         self._album_states.update(states)
         if emit_signal:
             self.albumStateChanged.emit()
@@ -197,6 +201,8 @@ class RenamerBackend(QObject):
 
     @Slot(str)
     def extract_soundtrack(self, album_name: str) -> None:
+        if self._is_extracting:
+            return
         if not self._output_folder:
             self.extractionFinished.emit("Error: Choose an output folder first")
             return
@@ -254,10 +260,11 @@ class RenamerBackend(QObject):
         except PermissionError as exc:
             import traceback
             logger.error(f"Permission error during rename: {exc}\n{traceback.format_exc()}")
-            QTimer.singleShot(0, lambda: self.permissionError.emit("Close the folder and try again."))
+            # Signals are thread-safe; a receiver-less singleShot from this worker thread never fires.
+            self.permissionError.emit("Close the folder and try again.")
             return {
                 "success": False,
-                "message": f"Permission denied. Please close the folder in Windows Explorer and try again.",
+                "message": "Error: Permission denied. Please close the folder in Windows Explorer and try again.",
                 "downloaded": True,
                 "integrity": None,
             }
@@ -354,8 +361,9 @@ class RenamerBackend(QObject):
         
         existing_dir = self._extractor.find_existing_album_dir(output_path, album_name)
         has_files = existing_dir is not None
-        
-        self._album_states[album_name] = "rename" if has_files else "extract"
+
+        # A failed or cancelled run leaves a partial folder; keep "extract" so it can be retried.
+        self._album_states[album_name] = "rename" if has_files and success else "extract"
         if self._current_album == album_name:
             self.albumStateChanged.emit()
         
@@ -609,10 +617,13 @@ class RenamerBackend(QObject):
                 self.coverImageChanged.emit()
                 self._album_states[self._current_album] = "rename"
             return message
-        except PermissionError as exc:
-            error_msg = "Permission denied. Please close the folder in Windows Explorer and try again."
+        except PermissionError:
+            error_msg = "Error: Permission denied. Please close the folder in Windows Explorer and try again."
             self.permissionError.emit("Close the folder and try again.")
             return error_msg
+        except Exception as exc:
+            logger.error(f"Rename error: {exc}")
+            return f"Error during rename: {exc}"
 
     @Property(str, notify=albumsChanged)
     def current_album_title(self) -> str:

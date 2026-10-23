@@ -17,6 +17,21 @@ from .config import AppConfig
 from .metadata import read_track_number, update_common_tags, update_title_and_album
 from .resources import ResourceLocator
 
+# Characters Windows forbids in filenames, mapped to their full-width forms so a title like
+# "Senpai, Are You Okay...?" still produces a valid file on every OS. Tags keep the real title.
+_FILENAME_SAFE = str.maketrans({"?": "？", ":": "：", "*": "＊", '"': "＂", "<": "＜", ">": "＞", "|": "｜", "/": "／", "\\": "＼"})
+
+
+def _safe_filename(name: str) -> str:
+    return name.translate(_FILENAME_SAFE)
+
+
+def _replace_target(source: Path, target: Path) -> None:
+    """Remove an existing target before a rename, unless it is the source itself
+    (a case-only rename on a case-insensitive filesystem)."""
+    if target.exists() and not target.samefile(source):
+        target.unlink()
+
 
 def normalize_path_macos(path: Path) -> Path:
     if sys.platform != "darwin":
@@ -774,9 +789,9 @@ class SoundtrackExtractor:
                 continue
             title = track_names[track_number - 1]
             if include_numbers:
-                new_name = f"{track_number:02d}. {title}.flac"
+                new_name = _safe_filename(f"{track_number:02d}. {title}.flac")
             else:
-                new_name = f"{title}.flac"
+                new_name = _safe_filename(f"{title}.flac")
             
             if sys.platform == "darwin":
                 new_name = unicodedata.normalize('NFD', new_name)
@@ -787,8 +802,7 @@ class SoundtrackExtractor:
             new_name_normalized = unicodedata.normalize('NFD', new_name) if sys.platform == "darwin" else new_name
             
             if path_normalized != new_name_normalized:
-                if new_path.exists() and new_path != path:
-                    new_path.unlink()
+                _replace_target(path, new_path)
                 path.rename(new_path)
                 path = new_path
             update_title_and_album(path, title=title, album=ALBUMS[album_name][language])
@@ -846,9 +860,9 @@ class SoundtrackExtractor:
                         continue
                     title = track_names[track_number - 1]
                     if include_numbers:
-                        new_name = f"{track_number:02d}. {title}.flac"
+                        new_name = _safe_filename(f"{track_number:02d}. {title}.flac")
                     else:
-                        new_name = f"{title}.flac"
+                        new_name = _safe_filename(f"{title}.flac")
                     
                     if sys.platform == "darwin":
                         new_name = unicodedata.normalize('NFD', new_name)
@@ -859,8 +873,7 @@ class SoundtrackExtractor:
                     new_name_normalized = unicodedata.normalize('NFD', new_name) if sys.platform == "darwin" else new_name
                     
                     if path_normalized != new_name_normalized:
-                        if new_path.exists() and new_path != path:
-                            new_path.unlink()
+                        _replace_target(path, new_path)
                         path.rename(new_path)
                         path = new_path
                     update_title_and_album(path, title=title, album=ALBUMS[album_name][language])
@@ -898,13 +911,12 @@ class SoundtrackExtractor:
                     
                 title = flat_track_list[track_number - 1]
                 if include_numbers:
-                    new_name = f"{track_number:02d}. {title}.flac"
+                    new_name = _safe_filename(f"{track_number:02d}. {title}.flac")
                 else:
-                    new_name = f"{title}.flac"
+                    new_name = _safe_filename(f"{title}.flac")
                 new_path = album_dir / new_name
                 if new_path != path:
-                    if new_path.exists():
-                        new_path.unlink()
+                    _replace_target(path, new_path)
                     path.rename(new_path)
                     path = new_path
                 update_title_and_album(path, title=title, album=ALBUMS[album_name][language])
@@ -997,7 +1009,7 @@ class SoundtrackExtractor:
 
             new_name = track.get("filename") or source_file.name
             if title:
-                new_name = f"{title}{source_file.suffix}"
+                new_name = _safe_filename(f"{title}{source_file.suffix}")
             
             if sys.platform == "darwin":
                 new_name = unicodedata.normalize('NFD', new_name)
@@ -1008,8 +1020,7 @@ class SoundtrackExtractor:
             dest_normalized = unicodedata.normalize('NFD', new_name) if sys.platform == "darwin" else new_name
             
             if source_normalized != dest_normalized:
-                if destination.exists() and destination != source_file:
-                    destination.unlink()
+                _replace_target(source_file, destination)
                 source_file.rename(destination)
             update_common_tags(
                 destination,

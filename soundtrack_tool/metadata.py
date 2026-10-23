@@ -16,7 +16,7 @@ def read_track_number(path: Path) -> int | None:
         value = audio.get("tracknumber")
         if not value:
             return None
-        return int(value[0])
+        return int(value[0].split("/")[0])  # tolerate "1/16" style tags
     except (ValueError, TypeError, IndexError):
         return None
 

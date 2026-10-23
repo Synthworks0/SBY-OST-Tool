@@ -35,38 +35,37 @@ class R2Client:
         url = self.build_url(relative_path)
         logger.debug("Downloading %s to %s", url, destination)
         destination.parent.mkdir(parents=True, exist_ok=True)
-        
+        # Write to a temp file and move it into place only once complete, so an
+        # interrupted download never leaves a truncated file that looks finished.
+        partial = destination.with_name(destination.name + ".part")
+
         max_retries = 3
-        for attempt in range(max_retries):
-            try:
-                with requests.get(url, stream=True, timeout=(30, 300)) as response:
-                    response.raise_for_status()
-                    with destination.open("wb") as fh:
-                        for chunk in response.iter_content(chunk_size=1048576):  # 1MB chunks
-                            if chunk:
-                                if self._cancel_event is not None and self._cancel_event.is_set():
-                                    try:
+        try:
+            for attempt in range(max_retries):
+                try:
+                    with requests.get(url, stream=True, timeout=(30, 300)) as response:
+                        response.raise_for_status()
+                        with partial.open("wb") as fh:
+                            for chunk in response.iter_content(chunk_size=1048576):  # 1MB chunks
+                                if chunk:
+                                    if self._cancel_event is not None and self._cancel_event.is_set():
                                         response.close()
-                                    finally:
-                                        try:
-                                            destination.unlink(missing_ok=True)
-                                        except Exception:
-                                            pass
-                                    raise RuntimeError("Download cancelled")
-                                fh.write(chunk)
-                        fh.flush()
-                        os.fsync(fh.fileno())
-                return
-            except (requests.exceptions.ChunkedEncodingError, 
-                    requests.exceptions.ConnectionError,
-                    requests.exceptions.Timeout,
-                    requests.exceptions.ReadTimeout) as exc:
-                if attempt < max_retries - 1:
-                    logger.warning(f"Download attempt {attempt + 1} failed: {exc}. Retrying...")
-                    if destination.exists():
-                        destination.unlink()
-                    continue
-                raise
+                                        raise RuntimeError("Download cancelled")
+                                    fh.write(chunk)
+                            fh.flush()
+                            os.fsync(fh.fileno())
+                    os.replace(partial, destination)
+                    return
+                except (requests.exceptions.ChunkedEncodingError,
+                        requests.exceptions.ConnectionError,
+                        requests.exceptions.Timeout,
+                        requests.exceptions.ReadTimeout) as exc:
+                    if attempt < max_retries - 1:
+                        logger.warning(f"Download attempt {attempt + 1} failed: {exc}. Retrying...")
+                        continue
+                    raise
+        finally:
+            partial.unlink(missing_ok=True)
 
 
 __all__ = ["R2Client"]
