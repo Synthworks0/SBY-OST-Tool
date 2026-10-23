@@ -133,6 +133,31 @@ ALBUMS = {
             } # Translated by me
         }
     },
+    "Dear Friend": {
+        "Japanese": "青春ブタ野郎はディアフレンドの夢を見ない Original Soundtrack",
+        "Romaji": "Seishun Buta Yarou wa Dear Friend no Yume wo Minai Original Soundtrack",
+        "English": "Rascal Does Not Dream of a Dear Friend Original Soundtrack",
+        "Tracks": {
+            "Japanese": [
+                "追憶の先へ", "いいでしょ？", "困惑", "狐につままれた気分", "自分からのメッセージ", "ディアフレンドの夢を見ない", "混在する日常", "聞いたことのない話", "書き換えられる現実", "先輩大丈夫…?",
+                "逼迫", "運命", "霧島透子の現在", "未来をくれた人", "親友との思い出", "正体", "歌う理由", "あの日から", "君に出会えてよかった", "ステージの彼女は",
+                "2人の足跡", "嫌な予感", "あの日の公園", "可能性の観測者", "確かな愛", "予定外", "天井の模様", "大人", "思春期", "それぞれの進む道",
+                "友達", "「誕生日、おめでとう」", "変わらない、変わりゆく日常", "これからも"
+            ],
+            "Romaji": [
+                "Tsuioku no Saki e", "Ii Desho?", "Konwaku", "Kitsune ni Tsumamareta Kibun", "Jibun kara no Message", "Dear Friend no Yume wo Minai", "Konzai suru Nichijou", "Kiita Koto no Nai Hanashi", "Kakikaerareru Genjitsu", "Senpai Daijoubu...?",
+                "Hippaku", "Unmei", "Kirishima Touko no Genzai", "Mirai wo Kureta Hito", "Shin'yuu to no Omoide", "Shoutai", "Utau Riyuu", "Ano Hi kara", "Kimi ni Deaete Yokatta", "Stage no Kanojo wa",
+                "Futari no Ashiato", "Iya na Yokan", "Ano Hi no Kouen", "Kanousei no Kansokusha", "Tashika na Ai", "Yoteigai", "Tenjou no Moyou", "Otona", "Shishunki", "Sorezore no Susumu Michi",
+                "Tomodachi", "'Tanjoubi, Omedetou'", "Kawaranai, Kawariyuku Nichijou", "Korekara mo"
+            ],
+            "English": [
+                "Beyond the Memories", "Isn't It Nice?", "Confusion", "Bewitched by a Fox", "A Message from Myself", "Does Not Dream of a Dear Friend", "Mingled Everyday Life", "A Story I've Never Heard", "A Reality Being Rewritten", "Senpai, Are You Okay...?",
+                "Urgency", "Destiny", "Touko Kirishima Now", "The One Who Gave Me a Future", "Memories with My Best Friend", "True Identity", "The Reason I Sing", "Since That Day", "I'm Glad I Met You", "The Girl on Stage",
+                "Footprints of Two", "A Bad Feeling", "The Park from That Day", "Observer of Possibilities", "Certain Love", "Unplanned", "The Pattern on the Ceiling", "Grown-Up", "Adolescence", "Each of Our Own Paths",
+                "Friends", "'Happy Birthday'", "Everyday Life, Unchanging Yet Ever-Changing", "From Now On, Too"
+            ] # Translated by me
+        }
+    },
     "Extras": {
         "Japanese": "エクストラ",
         "Romaji": "Ekusutora",
@@ -171,7 +196,7 @@ ALBUMS = {
             {
                 "subfolder": {
                     "Japanese": "不可思議のカルテ (全ヒロインVer.)",
-                    "Romaji": "Fukashigi no Karte All Heroine Ver.",
+                    "Romaji": "Fukashigi no Karte (All Heroine Ver.)",
                     "English": "Fukashigi no Karte (All Heroine Ver.)"
                 },
                 "filename": "Fukashigi no Karte (All Heroine Ver.).flac",
@@ -598,12 +623,12 @@ ALBUMS = {
                 "titles": {
                     "Japanese": "水平線は僕の古傷 (広川卯月Ver.)",
                     "Romaji": "Suiheisen wa Boku no Hurukizu (Hirokawa Uzuki Ver.)",
-                    "English": "The Horizon is My Scar (Uzuki Hirokawa Ver.)"
+                    "English": "The Horizon Is My Scar (Uzuki Hirokawa Ver.)"
                 },
                 "album_title": {
                     "Japanese": "水平線は僕の古傷 (広川卯月Ver.)",
                     "Romaji": "Suiheisen wa Boku no Hurukizu (Hirokawa Uzuki Ver.)",
-                    "English": "The Horizon is My Scar (Uzuki Hirokawa Ver.)"
+                    "English": "The Horizon Is My Scar (Uzuki Hirokawa Ver.)"
                 },
                 "track_number": 2,
                 "contributing_artists": {
@@ -688,12 +713,12 @@ ALBUMS = {
                 "titles": {
                     "Japanese": "水平線は僕の古傷 (赤城郁実Ver.)",
                     "Romaji": "Suiheisen wa Boku no Hurukizu (Akagi Ikumi Ver.)",
-                    "English": "The Horizon is My Scar (Ikumi Akagi Ver.)"
+                    "English": "The Horizon Is My Scar (Ikumi Akagi Ver.)"
                 },
                 "album_title": {
                     "Japanese": "水平線は僕の古傷 (赤城郁実Ver.)",
                     "Romaji": "Suiheisen wa Boku no Hurukizu (Akagi Ikumi Ver.)",
-                    "English": "The Horizon is My Scar (Ikumi Akagi Ver.)"
+                    "English": "The Horizon Is My Scar (Ikumi Akagi Ver.)"
                 },
                 "track_number": 2,
                 "contributing_artists": {
@@ -748,12 +773,12 @@ ALBUMS = {
                 "titles": {
                     "Japanese": "水平線は僕の古傷 (姫路紗良Ver.)",
                     "Romaji": "Suiheisen wa Boku no Hurukizu (Himeji Sara Ver.)",
-                    "English": "The Horizon is My Scar (Sara Himeji Ver.)"
+                    "English": "The Horizon Is My Scar (Sara Himeji Ver.)"
                 },
                 "album_title": {
                     "Japanese": "水平線は僕の古傷 (姫路紗良Ver.)",
                     "Romaji": "Suiheisen wa Boku no Hurukizu (Himeji Sara Ver.)",
-                    "English": "The Horizon is My Scar (Sara Himeji Ver.)"
+                    "English": "The Horizon Is My Scar (Sara Himeji Ver.)"
                 },
                 "track_number": 2,
                 "contributing_artists": {
@@ -808,12 +833,12 @@ ALBUMS = {
                 "titles": {
                     "Japanese": "水平線は僕の古傷 (岩見沢寧々Ver.)",
                     "Romaji": "Suiheisen wa Boku no Hurukizu (Iwamizawa Nene Ver.)",
-                    "English": "The Horizon is My Scar (Nene Iwamizawa Ver.)"
+                    "English": "The Horizon Is My Scar (Nene Iwamizawa Ver.)"
                 },
                 "album_title": {
                     "Japanese": "水平線は僕の古傷 (岩見沢寧々Ver.)",
                     "Romaji": "Suiheisen wa Boku no Hurukizu (Iwamizawa Nene Ver.)",
-                    "English": "The Horizon is My Scar (Nene Iwamizawa Ver.)"
+                    "English": "The Horizon Is My Scar (Nene Iwamizawa Ver.)"
                 },
                 "track_number": 2,
                 "contributing_artists": {
@@ -838,12 +863,12 @@ ALBUMS = {
                 "titles": {
                     "Japanese": "水平線は僕の古傷 (霧島透子Ver.)",
                     "Romaji": "Suiheisen wa Boku no Hurukizu (Kirishima Touko Ver.)",
-                    "English": "The Horizon is My Scar (Touko Kirishima Ver.)"
+                    "English": "The Horizon Is My Scar (Touko Kirishima Ver.)"
                 },
                 "album_title": {
                     "Japanese": "水平線は僕の古傷 (霧島透子Ver.)",
                     "Romaji": "Suiheisen wa Boku no Hurukizu (Kirishima Touko Ver.)",
-                    "English": "The Horizon is My Scar (Touko Kirishima Ver.)"
+                    "English": "The Horizon Is My Scar (Touko Kirishima Ver.)"
                 },
                 "track_number": 1,
                 "contributing_artists": {
@@ -940,6 +965,66 @@ ALBUMS = {
                     "Japanese": "広川卯月(CV:雨宮天), 赤城郁実(CV:山根綺), 姫路紗良(CV:小原好美), 霧島透子(CV:上田麗奈)",
                     "Romaji": "Hirokawa Uzuki(CV:Amamiya Sora), Akagi Ikumi(CV:Yamane Aya), Himeji Sara(CV:Kohara Konomi), Kirishima Touko(CV:Ueda Reina)",
                     "English": "Uzuki Hirokawa(CV:Sora Amamiya), Ikumi Akagi(CV:Aya Yamane), Sara Himeji(CV:Konomi Kohara), Touko Kirishima(CV:Reina Ueda)"
+                },
+                "album_artists": {
+                    "Japanese": "fox capture plan; Various Artists",
+                    "Romaji": "fox capture plan; Various Artists",
+                    "English": "fox capture plan; Various Artists"
+                },
+                "genre": "Film; Anime"
+            },
+            {
+                "subfolder": {
+                    "Japanese": "水平線は僕の古傷 finale",
+                    "Romaji": "Suiheisen wa Boku no Hurukizu finale",
+                    "English": "The Horizon Is My Scar finale"
+                },
+                "filename": "The Horizon Is My Scar finale.flac",
+                "titles": {
+                    "Japanese": "水平線は僕の古傷 finale",
+                    "Romaji": "Suiheisen wa Boku no Hurukizu finale",
+                    "English": "The Horizon Is My Scar finale"
+                },
+                "album_title": {
+                    "Japanese": "水平線は僕の古傷 finale",
+                    "Romaji": "Suiheisen wa Boku no Hurukizu finale",
+                    "English": "The Horizon Is My Scar finale"
+                },
+                "track_number": 1,
+                "contributing_artists": {
+                    "Japanese": "桜島麻衣(CV:瀬戸麻沙美), 美東美織, 広川卯月(CV:雨宮天), 赤城郁実(CV:山根綺), 姫路紗良(CV:小原好美), 岩見沢寧々(CV:上田麗奈), 古賀朋絵(CV:東山奈央), 双葉理央(CV:種﨑敦美), 豊浜のどか(CV:内田真礼), 梓川かえで(CV:久保ユリカ), 梓川花楓(CV:久保ユリカ), 牧之原翔子(CV:水瀬いのり)",
+                    "Romaji": "Sakurajima Mai(CV:Seto Asami), Mitou Miori, Hirokawa Uzuki(CV:Amamiya Sora), Akagi Ikumi(CV:Yamane Aya), Himeji Sara(CV:Kohara Konomi), Iwamizawa Nene(CV:Ueda Reina), Koga Tomoe(CV:Toyama Nao), Futaba Rio(CV:Tanezaki Atsumi), Toyohama Nodoka(CV:Uchida Maaya), Panda Kaede(CV:Kubo Yurika), Azusagawa Kaede(CV:Kubo Yurika), Makinohara Shoko(CV:Minase Inori)",
+                    "English": "Mai Sakurajima(CV:Asami Seto), Miori Mitou, Uzuki Hirokawa(CV:Sora Amamiya), Ikumi Akagi(CV:Aya Yamane), Sara Himeji(CV:Konomi Kohara), Nene Iwamizawa(CV:Reina Ueda), Tomoe Koga(CV:Nao Toyama), Rio Futaba(CV:Atsumi Tanezaki), Nodoka Toyohama(CV:Maaya Uchida), Panda Kaede(CV:Yurika Kubo), Kaede Azusagawa(CV:Yurika Kubo), Shoko Makinohara(CV:Inori Minase)"
+                },
+                "album_artists": {
+                    "Japanese": "fox capture plan; Various Artists",
+                    "Romaji": "fox capture plan; Various Artists",
+                    "English": "fox capture plan; Various Artists"
+                },
+                "genre": "Film; Anime"
+            },
+            {
+                "subfolder": {
+                    "Japanese": "水平線は僕の古傷 finale (インストゥルメンタルVer.)",
+                    "Romaji": "Suiheisen wa Boku no Hurukizu finale (Instrumental Ver.)",
+                    "English": "The Horizon Is My Scar finale (Instrumental Ver.)"
+                },
+                "filename": "The Horizon Is My Scar finale (Instrumental Ver.).flac",
+                "titles": {
+                    "Japanese": "水平線は僕の古傷 finale (インストゥルメンタルVer.)",
+                    "Romaji": "Suiheisen wa Boku no Hurukizu finale (Instrumental Ver.)",
+                    "English": "The Horizon Is My Scar finale (Instrumental Ver.)"
+                },
+                "album_title": {
+                    "Japanese": "水平線は僕の古傷 finale (インストゥルメンタルVer.)",
+                    "Romaji": "Suiheisen wa Boku no Hurukizu finale (Instrumental Ver.)",
+                    "English": "The Horizon Is My Scar finale (Instrumental Ver.)"
+                },
+                "track_number": 1,
+                "contributing_artists": {
+                    "Japanese": "fox capture plan",
+                    "Romaji": "fox capture plan",
+                    "English": "fox capture plan"
                 },
                 "album_artists": {
                     "Japanese": "fox capture plan; Various Artists",
@@ -1146,6 +1231,126 @@ ALBUMS = {
                     "English": "Silent Night"
                 },
                 "track_number": 1,
+                "contributing_artists": {
+                    "Japanese": "霧島透子(CV:上田麗奈)",
+                    "Romaji": "Kirishima Touko(CV:Ueda Reina)",
+                    "English": "Touko Kirishima(CV:Reina Ueda)"
+                },
+                "album_artists": {
+                    "Japanese": "fox capture plan; Various Artists",
+                    "Romaji": "fox capture plan; Various Artists",
+                    "English": "fox capture plan; Various Artists"
+                },
+                "genre": "Film; Anime"
+            },
+            {
+                "subfolder": {
+                    "Japanese": "霧島透子/Turn The World Upside Down",
+                    "Romaji": "Kirishima Touko/Turn The World Upside Down",
+                    "English": "Touko Kirishima/Turn The World Upside Down"
+                },
+                "filename": "Turn The World Upside Down.flac",
+                "titles": {
+                    "Japanese": "Turn The World Upside Down",
+                    "Romaji": "Turn The World Upside Down",
+                    "English": "Turn The World Upside Down"
+                },
+                "album_title": {
+                    "Japanese": "Turn The World Upside Down",
+                    "Romaji": "Turn The World Upside Down",
+                    "English": "Turn The World Upside Down"
+                },
+                "track_number": 1,
+                "contributing_artists": {
+                    "Japanese": "霧島透子(CV:上田麗奈)",
+                    "Romaji": "Kirishima Touko(CV:Ueda Reina)",
+                    "English": "Touko Kirishima(CV:Reina Ueda)"
+                },
+                "album_artists": {
+                    "Japanese": "fox capture plan; Various Artists",
+                    "Romaji": "fox capture plan; Various Artists",
+                    "English": "fox capture plan; Various Artists"
+                },
+                "genre": "Film; Anime"
+            },
+            {
+                "subfolder": {
+                    "Japanese": "霧島透子/Turn The World Upside Down",
+                    "Romaji": "Kirishima Touko/Turn The World Upside Down",
+                    "English": "Touko Kirishima/Turn The World Upside Down"
+                },
+                "filename": "Turn The World Upside Down (Piano Ver.).flac",
+                "titles": {
+                    "Japanese": "Turn The World Upside Down (Piano Ver.)",
+                    "Romaji": "Turn The World Upside Down (Piano Ver.)",
+                    "English": "Turn The World Upside Down (Piano Ver.)"
+                },
+                "album_title": {
+                    "Japanese": "Turn The World Upside Down (Piano Ver.)",
+                    "Romaji": "Turn The World Upside Down (Piano Ver.)",
+                    "English": "Turn The World Upside Down (Piano Ver.)"
+                },
+                "track_number": 2,
+                "contributing_artists": {
+                    "Japanese": "霧島透子(CV:上田麗奈)",
+                    "Romaji": "Kirishima Touko(CV:Ueda Reina)",
+                    "English": "Touko Kirishima(CV:Reina Ueda)"
+                },
+                "album_artists": {
+                    "Japanese": "fox capture plan; Various Artists",
+                    "Romaji": "fox capture plan; Various Artists",
+                    "English": "fox capture plan; Various Artists"
+                },
+                "genre": "Film; Anime"
+            },
+            {
+                "subfolder": {
+                    "Japanese": "霧島透子/Turn The World Upside Down",
+                    "Romaji": "Kirishima Touko/Turn The World Upside Down",
+                    "English": "Touko Kirishima/Turn The World Upside Down"
+                },
+                "filename": "Turn The World Upside Down (Band Ver.).flac",
+                "titles": {
+                    "Japanese": "Turn The World Upside Down (Band Ver.)",
+                    "Romaji": "Turn The World Upside Down (Band Ver.)",
+                    "English": "Turn The World Upside Down (Band Ver.)"
+                },
+                "album_title": {
+                    "Japanese": "Turn The World Upside Down (Band Ver.)",
+                    "Romaji": "Turn The World Upside Down (Band Ver.)",
+                    "English": "Turn The World Upside Down (Band Ver.)"
+                },
+                "track_number": 3,
+                "contributing_artists": {
+                    "Japanese": "霧島透子(CV:上田麗奈)",
+                    "Romaji": "Kirishima Touko(CV:Ueda Reina)",
+                    "English": "Touko Kirishima(CV:Reina Ueda)"
+                },
+                "album_artists": {
+                    "Japanese": "fox capture plan; Various Artists",
+                    "Romaji": "fox capture plan; Various Artists",
+                    "English": "fox capture plan; Various Artists"
+                },
+                "genre": "Film; Anime"
+            },
+            {
+                "subfolder": {
+                    "Japanese": "霧島透子/Turn The World Upside Down",
+                    "Romaji": "Kirishima Touko/Turn The World Upside Down",
+                    "English": "Touko Kirishima/Turn The World Upside Down"
+                },
+                "filename": "Turn The World Upside Down (Live Ver.).flac",
+                "titles": {
+                    "Japanese": "Turn The World Upside Down (Live Ver.)",
+                    "Romaji": "Turn The World Upside Down (Live Ver.)",
+                    "English": "Turn The World Upside Down (Live Ver.)"
+                },
+                "album_title": {
+                    "Japanese": "Turn The World Upside Down (Live Ver.)",
+                    "Romaji": "Turn The World Upside Down (Live Ver.)",
+                    "English": "Turn The World Upside Down (Live Ver.)"
+                },
+                "track_number": 4,
                 "contributing_artists": {
                     "Japanese": "霧島透子(CV:上田麗奈)",
                     "Romaji": "Kirishima Touko(CV:Ueda Reina)",

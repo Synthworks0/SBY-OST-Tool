@@ -64,6 +64,12 @@ ApplicationWindow {
                     accentColor = "#b43a3d"
                     textColor = "#ffffff"
                     break
+                case "Dear Friend":
+                    dominantColor = "#1d96d2"
+                    backgroundColor = "#063258"
+                    accentColor = "#11558c"
+                    textColor = "#ffffff"
+                    break
                 case "Extras":
                     dominantColor = extraColors[0]
                     backgroundColor = extraColors[1]

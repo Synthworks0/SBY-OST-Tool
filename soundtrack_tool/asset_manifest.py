@@ -766,6 +766,182 @@ ASSET_MANIFEST = {
       }
     ]
   },
+  "Dear Friend": {
+    "english_name": "Rascal Does Not Dream of a Dear Friend Original Soundtrack",
+    "cover": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/cover.jpg",
+    "tracks": [
+      {
+        "track_number": 1,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/01. \u8ffd\u61b6\u306e\u5148\u3078.flac",
+        "duration_seconds": 161
+      },
+      {
+        "track_number": 2,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/02. \u3044\u3044\u3067\u3057\u3087\uff1f.flac",
+        "duration_seconds": 42
+      },
+      {
+        "track_number": 3,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/03. \u56f0\u60d1.flac",
+        "duration_seconds": 38
+      },
+      {
+        "track_number": 4,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/04. \u72d0\u306b\u3064\u307e\u307e\u308c\u305f\u6c17\u5206.flac",
+        "duration_seconds": 99
+      },
+      {
+        "track_number": 5,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/05. \u81ea\u5206\u304b\u3089\u306e\u30e1\u30c3\u30bb\u30fc\u30b8.flac",
+        "duration_seconds": 49
+      },
+      {
+        "track_number": 6,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/06. \u30c7\u30a3\u30a2\u30d5\u30ec\u30f3\u30c9\u306e\u5922\u3092\u898b\u306a\u3044.flac",
+        "duration_seconds": 19
+      },
+      {
+        "track_number": 7,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/07. \u6df7\u5728\u3059\u308b\u65e5\u5e38.flac",
+        "duration_seconds": 100
+      },
+      {
+        "track_number": 8,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/08. \u805e\u3044\u305f\u3053\u3068\u306e\u306a\u3044\u8a71.flac",
+        "duration_seconds": 71
+      },
+      {
+        "track_number": 9,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/09. \u66f8\u304d\u63db\u3048\u3089\u308c\u308b\u73fe\u5b9f.flac",
+        "duration_seconds": 82
+      },
+      {
+        "track_number": 10,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/10. \u5148\u8f29\u5927\u4e08\u592b\u2026\uff1f.flac",
+        "duration_seconds": 101
+      },
+      {
+        "track_number": 11,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/11. \u903c\u8feb.flac",
+        "duration_seconds": 46
+      },
+      {
+        "track_number": 12,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/12. \u904b\u547d.flac",
+        "duration_seconds": 53
+      },
+      {
+        "track_number": 13,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/13. \u9727\u5cf6\u900f\u5b50\u306e\u73fe\u5728.flac",
+        "duration_seconds": 54
+      },
+      {
+        "track_number": 14,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/14. \u672a\u6765\u3092\u304f\u308c\u305f\u4eba.flac",
+        "duration_seconds": 38
+      },
+      {
+        "track_number": 15,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/15. \u89aa\u53cb\u3068\u306e\u601d\u3044\u51fa.flac",
+        "duration_seconds": 56
+      },
+      {
+        "track_number": 16,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/16. \u6b63\u4f53.flac",
+        "duration_seconds": 37
+      },
+      {
+        "track_number": 17,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/17. \u6b4c\u3046\u7406\u7531.flac",
+        "duration_seconds": 33
+      },
+      {
+        "track_number": 18,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/18. \u3042\u306e\u65e5\u304b\u3089.flac",
+        "duration_seconds": 46
+      },
+      {
+        "track_number": 19,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/19. \u541b\u306b\u51fa\u4f1a\u3048\u3066\u3088\u304b\u3063\u305f.flac",
+        "duration_seconds": 266
+      },
+      {
+        "track_number": 20,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/20. \u30b9\u30c6\u30fc\u30b8\u306e\u5f7c\u5973\u306f.flac",
+        "duration_seconds": 50
+      },
+      {
+        "track_number": 21,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/21. 2\u4eba\u306e\u8db3\u8de1.flac",
+        "duration_seconds": 245
+      },
+      {
+        "track_number": 22,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/22. \u5acc\u306a\u4e88\u611f.flac",
+        "duration_seconds": 42
+      },
+      {
+        "track_number": 23,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/23. \u3042\u306e\u65e5\u306e\u516c\u5712.flac",
+        "duration_seconds": 29
+      },
+      {
+        "track_number": 24,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/24. \u53ef\u80fd\u6027\u306e\u89b3\u6e2c\u8005.flac",
+        "duration_seconds": 270
+      },
+      {
+        "track_number": 25,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/25. \u78ba\u304b\u306a\u611b.flac",
+        "duration_seconds": 34
+      },
+      {
+        "track_number": 26,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/26. \u4e88\u5b9a\u5916.flac",
+        "duration_seconds": 32
+      },
+      {
+        "track_number": 27,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/27. \u5929\u4e95\u306e\u6a21\u69d8.flac",
+        "duration_seconds": 138
+      },
+      {
+        "track_number": 28,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/28. \u5927\u4eba.flac",
+        "duration_seconds": 193
+      },
+      {
+        "track_number": 29,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/29. \u601d\u6625\u671f.flac",
+        "duration_seconds": 196
+      },
+      {
+        "track_number": 30,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/30. \u305d\u308c\u305e\u308c\u306e\u9032\u3080\u9053.flac",
+        "duration_seconds": 295
+      },
+      {
+        "track_number": 31,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/31. \u53cb\u9054.flac",
+        "duration_seconds": 118
+      },
+      {
+        "track_number": 32,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/32. \u300c\u8a95\u751f\u65e5\u3001\u304a\u3081\u3067\u3068\u3046\u300d.flac",
+        "duration_seconds": 154
+      },
+      {
+        "track_number": 33,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/33. \u5909\u308f\u3089\u306a\u3044\u3001\u5909\u308f\u308a\u3086\u304f\u65e5\u5e38.flac",
+        "duration_seconds": 103
+      },
+      {
+        "track_number": 34,
+        "relative_path": "Rascal Does Not Dream of a Dear Friend Original Soundtrack/34. \u3053\u308c\u304b\u3089\u3082.flac",
+        "duration_seconds": 26
+      }
+    ]
+  },
   "Extras": {
     "english_name": "Extras",
     "cover": "Extras/cover.jpg",
@@ -996,6 +1172,36 @@ ASSET_MANIFEST = {
         "track_number": 41,
         "relative_path": "Extras/Sweet Bullet/Ultrasonic Melody/Ultrasonic Melody.flac",
         "duration_seconds": 272
+      },
+      {
+        "track_number": 42,
+        "relative_path": "Extras/The Horizon Is My Scar finale/The Horizon Is My Scar finale.flac",
+        "duration_seconds": 281
+      },
+      {
+        "track_number": 43,
+        "relative_path": "Extras/The Horizon Is My Scar finale (Instrumental Ver.)/The Horizon Is My Scar finale (Instrumental Ver.).flac",
+        "duration_seconds": 280
+      },
+      {
+        "track_number": 44,
+        "relative_path": "Extras/Touko Kirishima/Turn The World Upside Down/Turn The World Upside Down.flac",
+        "duration_seconds": 256
+      },
+      {
+        "track_number": 45,
+        "relative_path": "Extras/Touko Kirishima/Turn The World Upside Down/Turn The World Upside Down (Piano Ver.).flac",
+        "duration_seconds": 259
+      },
+      {
+        "track_number": 46,
+        "relative_path": "Extras/Touko Kirishima/Turn The World Upside Down/Turn The World Upside Down (Band Ver.).flac",
+        "duration_seconds": 257
+      },
+      {
+        "track_number": 47,
+        "relative_path": "Extras/Touko Kirishima/Turn The World Upside Down/Turn The World Upside Down (Live Ver.).flac",
+        "duration_seconds": 255
       }
     ]
   }
